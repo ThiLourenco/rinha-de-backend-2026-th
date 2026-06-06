@@ -4,3 +4,5 @@ dist
 .gitignore
 README.md
 test
+docker-compose.yml
+.yml
