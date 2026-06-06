@@ -5,7 +5,7 @@ networks:
 services:
 
   api01:
-    build: .
+    image: th1d0ck3r/rinha-backend-2026-node:1.0
     expose:
       - "9999"
 
@@ -19,7 +19,7 @@ services:
           memory: 150M
 
   api02:
-    build: .
+    image: th1d0ck3r/rinha-backend-2026-node:1.0
     expose:
       - "9999"
 
